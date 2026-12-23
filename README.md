@@ -61,3 +61,7 @@ The project is the folder that contains `recall-dev`. To point `check.sh` at ano
 The original Recall master prompt was never received, so `references/SPEC.md` covers only the messages that were. To add it, save it in the project's `docs/` folder and ask either agent to import it using the first section of `SPEC.md`.
 
 Tested with Claude Code 2.1.356 and Codex 0.172.0.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
