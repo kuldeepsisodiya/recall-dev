@@ -1,6 +1,17 @@
 # recall-dev
 
-A development skill for Recall, the native macOS voice tutor. Claude Code and Codex share this one folder through links, so an edit here reaches both.
+A skill that teaches Claude Code and Codex how to build Recall, and lets either one pick up where the other stopped.
+
+**Recall** is a native macOS voice tutor for engineering students, now in early development. It's designed to teach from your own textbooks: you ask a question aloud in English, Hindi or Hinglish, and it explains the answer and shows the page it came from. You can interrupt it, ask follow-ups, and answer its questions back.
+
+**recall-dev** is the development guide for that app, not the app itself. It gives an AI agent:
+
+- the approved plan, from M0 (technical checks) to M7 (release)
+- the requirements, architecture, audio, design and security notes, loaded only when needed
+- a short progress file, so work continues across sessions and agents
+- scripts to look up a milestone, build the app and run its tests
+
+Both agents share this one folder through links, so an edit here reaches both. The app's code is in a separate private repository, so building and testing need access to it.
 
 Agents start at `SKILL.md`. This file is for people.
 
